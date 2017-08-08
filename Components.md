@@ -4,7 +4,7 @@
 * 1 x Sense HAT
 * 1 x 15V/5A DC power source  
 * 1 x 5V DC 0.4W vapo 7.82m3/h 20dBA   
-* 4 x Heatsink 20x32x30mm RHT 8 C / W  
+* 4 x Heatsink 20x32x30mm RHT 8 ºC / W  
 * 40 x jumper cables (male-female)  (20 cm)
 * 2 x Peltier TEC1-12704 15.4V/4.3A 36W 68C
 * 2 x 2.2 Ohm 20 W
