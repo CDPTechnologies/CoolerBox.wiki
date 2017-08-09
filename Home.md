@@ -10,4 +10,9 @@ You can switch out components if you have other components. The system will work
 Controller is the library for the main system control application  
 CoolerSystem connects everything together to a system.
 
+System offers template temperatures for 
+* Beer
+* Wine
+* Tomato
+
 
