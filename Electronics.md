@@ -1,2 +1,2 @@
 # Circut Design
-![](http://i.imgur.com/FPpvIAz.png)
+![](http://i.imgur.com/BZnMF6D.png)
