@@ -48,4 +48,9 @@ Cut off the male part of the jumper cable. Attach it to the respective place on 
 For the 5V voltage, use Raspberry Pi 5V pin.
 ## Peltier switches
 To be added
-## 
+## Final Product
+![](http://i.imgur.com/HIhe9gN.jpg)  
+![](http://i.imgur.com/FvYd3sJ.jpg)  
+![](http://i.imgur.com/RwlWTSi.jpg)  
+
+***You can use Tie Mounts to do some sort of cable management***
