@@ -12,3 +12,8 @@
 * 1 x Styrofoam Cooler
 ___
 
+# Additional tools recommended
+* soldering tool + soldering essentials
+* scissors
+* screwdrivers
+* cable cutting equipment
