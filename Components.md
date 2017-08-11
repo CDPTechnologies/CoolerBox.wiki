@@ -11,10 +11,13 @@
 * 6 x 1 Ohm 10 W
 * 1 x Styrofoam Cooler
 * 4 x Small Angle Bracket
+* 4 x 80x20x2.0 Metal nailing plate
+* High Voltage Cables
+
 ___
 
-# Additional tools recommended
-* soldering tool + soldering essentials
+# Recommended Additional tools
+* soldering tool + soldering Essentials
 * scissors
 * screwdrivers
 * cable cutting equipment
