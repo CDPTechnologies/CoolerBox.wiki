@@ -26,7 +26,7 @@ We put Peltier element between two nailing boards and put termopasta on both sid
 ![](http://i.imgur.com/qF4PDlQ.jpg)
 Then put the heatsink on the plate.
 ![](http://i.imgur.com/LU0TnVG.jpg)
-Then use X to fix the position of the heatsink.  
+Then use angle support and a nailing plate to fix the position of the heatsink.  
 ![](http://i.imgur.com/u9Ux4DN.jpg)  
 *Do the same actions for the both Peltier elements*  
 *You can use wago connectors to connect the different elements to the Peltier like resistors or solder them together*
