@@ -1,10 +1,10 @@
-Welcome to the CoolerBox wiki!
+Welcome to the coolerbox wiki!
 
 ## Introduction  
-The object of this project is to create an easy solution to hold your items at a set temperature.  
-This project uses CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/CoolerBox/wiki/Components) page for the components suggested in this project.   
+The object of this project is to create an easy solution for holding items at a set temperature.  
+This project uses [CDP Studio](http://cdpstudio.com/) in conjunction with CDP Framework to easily solve this problem. Check the [components](https://github.com/CDPTechnologies/CoolerBox/wiki/Components) page for the components suggested in this project.   
   
-You can switch out components if you have other components. The system will work fine if it's correctly connected.
+You can switch out components if needed. The system will work fine if it's correctly connected and acknowledges electrical limitations for certain components.
 
 ## Additional Info  
 Controller is the library for the main system control application  
