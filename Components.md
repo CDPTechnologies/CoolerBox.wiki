@@ -10,7 +10,7 @@
 * 2 x 2.2 Ohm 20 W
 * 6 x 1 Ohm 10 W
 * 1 x Styrofoam Cooler
-* 4 x Angle Supports
+* 4 x Small Angle Bracket
 ___
 
 # Additional tools recommended
