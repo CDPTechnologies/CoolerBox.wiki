@@ -53,7 +53,7 @@ For the 5V voltage, use Raspberry Pi 5V pin.
 ![](http://i.imgur.com/GlG3i1L.jpg)
 ***Then connect the power source to input***
 ![](http://i.imgur.com/adLr5zo.jpg)
-*** When MOSFET is on the led indicator will turn on***
+***When MOSFET is on the led indicator will turn on***
 ## Final Product
 ![](http://i.imgur.com/HIhe9gN.jpg)  
 ![](http://i.imgur.com/FvYd3sJ.jpg)  
