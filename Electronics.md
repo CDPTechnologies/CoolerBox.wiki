@@ -47,7 +47,12 @@ Then connect the required jumper cables to their respective counterparts on sens
 Cut off the male part of the jumper cable. Attach it to the respective place on the switch.  
 For the 5V voltage, use Raspberry Pi 5V pin.
 ## Peltier switches
-To be added
+***Connect the Control signal ground to ground header and signal to the respective pin at RPI***
+![](http://i.imgur.com/PFwvIec.jpg)
+***Connect the peltier Positive and Ground to Peltiers output***
+![](http://i.imgur.com/GlG3i1L.jpg)
+***Then connect the power source to input***
+![](http://i.imgur.com/adLr5zo.jpg)
 ## Final Product
 ![](http://i.imgur.com/HIhe9gN.jpg)  
 ![](http://i.imgur.com/FvYd3sJ.jpg)  
