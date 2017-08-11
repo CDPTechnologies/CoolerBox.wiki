@@ -1,6 +1,6 @@
 # Circut Design
 ***Main Circut***
-![](http://i.imgur.com/Q9yThTP.png)
+![](http://i.imgur.com/TnDVD0V.png)
 
 
 ***Sense HAT***  
