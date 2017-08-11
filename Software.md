@@ -37,3 +37,9 @@ Make sure to select toolkit as raspbian Jessie.
 If you don't have the kit refer [here](https://github.com/CDPTechnologies/WeatherStation/wiki/WeatherStation-setup#kit)  
 ![](http://i.imgur.com/0Ynz0BM.png)
 
+# Running
+To initiate the software. Right click CoolerSystem and run.
+If everything is correctly done. Should start building and deploying the software to the Raspberry Pi.
+
+## Additional Notes
+You can make the GUI run on an additional Raspberry PI. Using the same steps as seen above e.g finding the ip and setting the application to an RPI with a toolkit.
