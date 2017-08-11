@@ -1,6 +1,7 @@
 # Circut Design
 ***Main Circut***
 [![](http://i.imgur.com/TnDVD0V.png)](http://i.imgur.com/TnDVD0V.png)
+**Click on the image to make it bigger**
 
 ***Sense HAT***  
 *Use jumper cables to connect from senseHAT to Raspberry Pi*  
