@@ -25,7 +25,7 @@
 ![](http://i.imgur.com/aVakpWY.png)
 ***Find the IP of the Raspberry Pi.***  
 *If you don't know the IP of your Raspberry Pi.*  
-*Use network scanner to determine the IP or refer to the other.*
+*Use network scanner to determine the IP or refer to the other*
 [Guide](https://github.com/CDPTechnologies/WeatherStation/wiki/Raspberry-PI-setup#network-configuration)  
 ![](http://i.imgur.com/yIXDmKz.png)
 *Find the RPI and enter the default passwords.*  
