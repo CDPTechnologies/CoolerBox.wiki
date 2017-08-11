@@ -10,11 +10,11 @@ _https://pinout.xyz/pinout/sense_hat_
 ___
 ## Assembly
 ### Cutting Holes in a coolerbox
-***Tip: Heat up the blade you're cutting with. It makes the cutting easier***  
-***First we cut holes for peltiers***  
+***Tip: Heat up the blade you're cutting with. It makes the cutting easier.***  
+***First we cut holes for peltiers.***  
 ![](http://i.imgur.com/IbJGLyn.jpg)  
 ![](http://i.imgur.com/0J3M195.jpg)  
-*If mistakes are made in cutting you can use silicon to fix them*  
+*If mistakes are made in cutting you can use silicon to fix them.*  
 #### Hole for the senseHAT shield
 ![](http://i.imgur.com/LYOVu2J.jpg) 
 ## Fan hole  
@@ -28,8 +28,8 @@ Then put the heatsink on the plate.
 ![](http://i.imgur.com/LU0TnVG.jpg)
 Then use angle brackets and a nailing plate to fix the position of the heatsink.  
 ![](http://i.imgur.com/u9Ux4DN.jpg)  
-*Do the same actions for the both Peltier elements*  
-*You can use wago connectors to connect the different elements to the Peltier like resistors or solder them together*
+*Do the same actions for the both Peltier elements.*  
+*You can use wago connectors to connect the different elements to the Peltier like resistors or solder them together.*
 ### Raspberry Pi - pin connections
 You have to make yourself a ground pin header since Raspberry Pi does not have enough ground pins.
 ![](http://i.imgur.com/ra2Fdil.jpg)
@@ -47,16 +47,16 @@ Then connect the required jumper cables to their respective counterparts on sens
 Cut off the male part of the jumper cable. Attach it to the respective place on the switch.  
 For the 5V voltage, use Raspberry Pi 5V pin.
 ## Peltier switches
-***Connect the Control signal ground to ground header and signal to the respective pin at RPI***
+***Connect the Control signal ground to ground header and signal to the respective pin at RPI.***
 ![](http://i.imgur.com/PFwvIec.jpg)
-***Connect the peltier Positive and Ground to Peltiers output***
+***Connect the peltier Positive and Ground to Peltiers output.***
 ![](http://i.imgur.com/GlG3i1L.jpg)
-***Then connect the power source to input***
+***Then connect the power source to input.***
 ![](http://i.imgur.com/adLr5zo.jpg)
-***When MOSFET is on the led indicator will turn on***
+***When MOSFET is on the led indicator will turn on.***
 ## Final Product
 ![](http://i.imgur.com/HIhe9gN.jpg)  
 ![](http://i.imgur.com/FvYd3sJ.jpg)  
 ![](http://i.imgur.com/RwlWTSi.jpg)  
 
-***You can use Tie Mounts to do some sort of cable management***
+***You can use Tie Mounts to do some sort of cable management.***
