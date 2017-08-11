@@ -10,25 +10,25 @@
 
 **Control**
 
-* Required Temperature - You can set the temperature required for your items in a container
-* Current Required Temperature - You can see the current required temperature and if it is a template or a custom set temperature
+* Required Temperature - You can set the temperature required for your items in a container.
+* Current Required Temperature - You can see the current required temperature and if it is a template or a custom set temperature.
 * Current State - You will see the current state. If it's heating or cooling the container.
 * Reset to Default - Resets everything to default e.g Beer which is set to as a default.
 * Common Templates - Collection of set temperatures for items.
 
 **History**  
-*Shows the history of temperature in the box*
+*Shows the history of temperature in the box.*
 
 ### Setting the devices
 
 ![](http://i.imgur.com/gV02Brk.png)
 ![](http://i.imgur.com/aVakpWY.png)
-***Find the IP of the Raspberry Pi***  
+***Find the IP of the Raspberry Pi.***  
 *If you don't know the IP of your Raspberry Pi.*  
-*Use network scanner to determine the IP or refer to the other*
+*Use network scanner to determine the IP or refer to the other.*
 [Guide](https://github.com/CDPTechnologies/WeatherStation/wiki/Raspberry-PI-setup#network-configuration)  
 ![](http://i.imgur.com/yIXDmKz.png)
-*Find the RPI and enter the default passwords*  
+*Find the RPI and enter the default passwords.*  
 `user:pi
 password:raspberry`  
 ![](http://i.imgur.com/hTv3nd4.png)  
