@@ -22,3 +22,6 @@ ___
 * scissors
 * screwdrivers
 * cable cutting equipment
+
+# Additional info
+* This should help you with [Heatsink selection](http://www.getecna.com/how-to-select-heatsink.php)
