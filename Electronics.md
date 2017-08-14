@@ -15,6 +15,7 @@ ___
 ## Assembly
 ### Cutting Holes in a coolerbox
 ***Tip: Heat up the blade you're cutting with. It makes the cutting easier.***  
+***You can cut the holes wherever you desire.***
 ***First we cut holes for peltiers.***  
 ![](http://i.imgur.com/IbJGLyn.jpg)  
 ![](http://i.imgur.com/0J3M195.jpg)  
