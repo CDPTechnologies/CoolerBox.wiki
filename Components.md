@@ -18,7 +18,7 @@
 ___
 
 # Recommended Additional tools
-* soldering tool + soldering Essentials
+* soldering tool + soldering Essentials / wago connectors
 * scissors
 * screwdrivers
 * cable cutting equipment
