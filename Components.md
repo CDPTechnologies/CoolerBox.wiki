@@ -11,8 +11,8 @@
 * 6 x 1 Ohm 10 W
 * 1 x Styrofoam Cooler
 * 4 x Small Angle Bracket
-* 4 x 80x20x2.0 Metal nailing plate
-* 4 x dimensions added later - metal nailing plate
+* 4 x 80x40x2.0 Metal nailing plate
+* 4 x 80x15 - metal nailing plate
 * High Voltage Cables
 
 ___
