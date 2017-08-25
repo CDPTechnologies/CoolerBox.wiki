@@ -1,3 +1,4 @@
+![CDP Studio logo](http://cdpstudio.com/Userfiles/Upload/images/logo.png)  
 Welcome to the coolerbox wiki!
 
 ## Introduction  
