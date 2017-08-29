@@ -13,7 +13,7 @@
 * 4 x Small Angle Bracket
 * 4 x 80x40x2.0 Metal nailing plate
 * 4 x 80x15 - metal nailing plate
-* High Voltage Cables
+* Voltage Cables that endure ~20V 
 
 ___
 
